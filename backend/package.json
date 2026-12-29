@@ -1,0 +1,47 @@
+{
+  "name": "medverify-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MEDVERIFY Node.js Express API, Cryptography, Fabric Gateway, Analytics & Real-Time Engine",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/scripts/seed.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.12.5",
+    "@hyperledger/fabric-gateway": "^1.7.1",
+    "axios": "^1.7.9",
+    "bcryptjs": "^2.4.3",
+    "circomlibjs": "^0.1.7",
+    "compression": "^1.7.5",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "mongoose": "^8.9.5",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "node-forge": "^1.3.1",
+    "nodemailer": "^6.9.16",
+    "otplib": "^12.0.1",
+    "pdfkit": "^0.16.0",
+    "qrcode": "^1.5.4",
+    "snarkjs": "^0.7.5",
+    "socket.io": "^4.8.1",
+    "uuid": "^11.0.5",
+    "web-push": "^3.6.7",
+    "winston": "^3.17.0",
+    "zod": "^3.24.1",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.4",
+    "supertest": "^7.0.0",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "medverify-zkp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Circom Poseidon & Plonk Zero-Knowledge Proof pipeline for MEDVERIFY",
+  "scripts": {
+    "compile": "node scripts/compile.js",
+    "setup": "node scripts/setup.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "circom2": "^0.2.23",
+    "circomlib": "^2.0.5",
+    "circomlibjs": "^0.1.7",
+    "snarkjs": "^0.7.5"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.8"
+  }
+}

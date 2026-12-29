@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+**/node_modules/
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.p12
+!docs/**
+!fabric-network/**/*.example
+
+# Build outputs
+frontend/.svelte-kit/
+frontend/build/
+frontend/dist/
+backend/dist/
+backend/uploads/*
+!backend/uploads/.gitkeep
+zkp/build/*
+!zkp/build/.gitkeep
+zkp/keys/*.zkey
+zkp/keys/*.ptau
+ai-service/models/*.onnx
+!ai-service/models/.gitkeep
+ai-service/tmp/*
+!ai-service/tmp/.gitkeep
+
+# Logs & OS
+logs/
+*.log
+.DS_Store
+Thumbs.db
+coverage/

@@ -1,0 +1,18 @@
+# MEDVERIFY Hyperledger Fabric 2.5 Network Configuration
+
+PeerOrg1:
+  MspID: Org1MSP
+  Endpoint: localhost:7051
+  TlsHostnameOverride: peer0.org1.example.com
+
+PeerOrg2:
+  MspID: Org2MSP
+  Endpoint: localhost:9051
+  TlsHostnameOverride: peer0.org2.example.com
+
+Channel: medverify-channel
+Chaincodes:
+  - name: drugContract
+    contracts: [DrugContract]
+  - name: patientRecordContract
+    contracts: [PatientRecordContract]

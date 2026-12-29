@@ -1,0 +1,8 @@
+<script>
+  import AppShell from '$lib/components/AppShell.svelte';
+  import OrgProfilePanel from '$lib/components/OrgProfilePanel.svelte';
+</script>
+
+<AppShell portalRole="CONSUMER" pageTitle="Consumer Profile & MFA">
+  <OrgProfilePanel />
+</AppShell>

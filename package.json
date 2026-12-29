@@ -1,0 +1,15 @@
+{
+  "name": "medverify",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MEDVERIFY — Blockchain-Based Pharmaceutical Traceability and Secure Healthcare Management System",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "seed": "npm --prefix backend run seed",
+    "test:backend": "npm --prefix backend test",
+    "test:frontend": "npm --prefix frontend test",
+    "test:chaincode": "npm --prefix chaincode test",
+    "test:zkp": "npm --prefix zkp test"
+  }
+}

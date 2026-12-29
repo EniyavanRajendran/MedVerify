@@ -1,0 +1,8 @@
+{
+  "model_name": "PatchCore-ONNX-FewShot-v1",
+  "reference_count": 18,
+  "coreset_size": 320,
+  "grid_size": 12,
+  "score_scale": 1.5,
+  "default_threshold": 0.55
+}
